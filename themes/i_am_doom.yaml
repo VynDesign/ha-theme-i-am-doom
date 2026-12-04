@@ -1,0 +1,273 @@
+I AM DOOM:
+  uix-theme: I AM DOOM
+  uix-drawer: |
+    aside.mdc-drawer {
+      background: transparent !important;
+    }
+
+  uix-sidebar: |
+    :host {
+      background: linear-gradient(
+                    180deg,
+                    rgba(2, 5, 3, 0.86) 0%,
+                    rgba(2, 5, 3, 0.72) 28%,
+                    rgba(2, 5, 3, 0.62) 50%,
+                    rgba(2, 5, 3, 0.72) 72%,
+                    rgba(2, 5, 3, 0.86) 100%
+                  ),
+                  top / 100% auto no-repeat url("https://githubusercontent.com") !important;
+      --sidebar-background-color: transparent !important;
+      border-right: 6px solid #020302 !important;
+    }
+    paper-listbox {
+      background: transparent !important;
+    }
+    paper-icon-item,
+    a {
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95) !important;
+    }
+    ha-icon {
+      filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.9)) !important;
+    }
+
+  uix-view-yaml: |
+    .: |
+      hui-sections-view {
+        --ha-view-sections-column-gap: 24px !important;
+        --ha-view-sections-row-gap: 20px !important;
+      }
+      .badges,
+      hui-view-badges {
+        gap: 10px !important;
+        padding: 10px 4px 16px 4px !important;
+      }
+    "hui-sections-view$": |
+      hui-grid-section {
+        display: block !important;
+        background: #020302 !important;
+        border: 8px solid #020302 !important;
+        border-radius: 38px 22px 18px 12px !important;
+        overflow: hidden !important;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.78) !important;
+        align-self: start !important;
+        --ha-section-grid-column-gap: 4px !important;
+        --ha-section-grid-row-gap: 4px !important;
+        --grid-card-gap: 4px !important;
+      }
+
+  uix-badge-yaml: |
+    .: |
+      ha-badge {
+        --ha-badge-size: auto !important;
+        --ha-badge-border-radius: 20px 8px 16px 10px !important;
+        --primary-text-color: #071409 !important;
+        --secondary-text-color: #16301A !important;
+        --state-inactive-color: #163B1C !important;
+        --rgb-state-inactive-color: 22, 59, 28 !important;
+        --state-unavailable-color: #163B1C !important;
+        --rgb-state-unavailable-color: 22, 59, 28 !important;
+        --state-icon-color: #163B1C !important;
+        --icon-primary-color: #163B1C !important;
+        color: #071409 !important;
+      }
+    "ha-badge$": |
+      .badge {
+        height: auto !important;
+        padding: 15px !important;
+        color: #071409 !important;
+        --state-inactive-color: #163B1C !important;
+        --rgb-state-inactive-color: 22, 59, 28 !important;
+        --state-unavailable-color: #163B1C !important;
+        --rgb-state-unavailable-color: 22, 59, 28 !important;
+        background: radial-gradient(
+          ellipse 85% 75% at center,
+          rgba(212, 238, 193, 0.68) 0%,
+          rgba(228, 247, 132, 0.72) 30%,
+          rgba(144, 205, 102, 0.78) 65%,
+          rgba(42, 99, 30, 0.86) 100%
+        ) !important;
+        border: 4px solid #020302 !important;
+        border-radius: 20px 8px 16px 10px !important;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65) !important;
+      }
+
+  uix-card: |
+    ha-card {
+      box-sizing: border-box !important;
+      overflow: hidden !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      padding: 0px 10px !important;
+
+      /* Dark obsidian-forest ink for high contrast across the bright stained-glass gradient */
+      --primary-text-color: #071409 !important;
+      --secondary-text-color: #16301A !important;
+      --disabled-text-color: #163B1C !important;
+      --ha-card-header-color: #071409 !important;
+
+      /* Force dark forest green on inactive icons, and medium arch-green on active sliders */
+      --state-inactive-color: #163B1C !important;
+      --rgb-state-inactive-color: 22, 59, 28 !important;
+      --state-unavailable-color: #163B1C !important;
+      --rgb-state-unavailable-color: 22, 59, 28 !important;
+      --state-icon-color: #163B1C;
+      --paper-item-icon-color: #163B1C !important;
+      --icon-primary-color: #163B1C !important;
+      --state-light-active-color: #2E7D32 !important;
+      --tile-color: #2E7D32 !important;
+
+      color: #071409 !important;
+      background: radial-gradient(
+        ellipse 85% 75% at center,
+        rgba(212, 238, 193, 0.62) 0%,
+        rgba(228, 247, 132, 0.66) 30%,
+        rgba(144, 205, 102, 0.74) 65%,
+        rgba(42, 99, 30, 0.84) 100%
+      ) !important;
+      backdrop-filter: blur(8px) !important;
+      -webkit-backdrop-filter: blur(8px) !important;
+      border-radius: 35px 8px 22px 14px !important;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.78) !important;
+    }
+
+    /* Active Tile cards (including input_boolean, switch, light): Light-arch emerald green (#2E7D32) */
+    ha-card.active,
+    ha-card[data-state="on"],
+    ha-card[state="on"] {
+      --tile-color: #2E7D32 !important;
+      --state-icon-color: #2E7D32 !important;
+      --icon-primary-color: #2E7D32 !important;
+    }
+
+    ha-card.active ha-tile-icon,
+    ha-card[data-state="on"] ha-tile-icon,
+    ha-card[state="on"] ha-tile-icon {
+      --tile-icon-color: #2E7D32 !important;
+      --icon-primary-color: #2E7D32 !important;
+      --state-icon-color: #2E7D32 !important;
+      color: #2E7D32 !important;
+    }
+
+    /* Keep the icon inside active Tile toggle switches crisp pale cream (#F4FBF4) against the #2E7D32 pill */
+    ha-card.active hui-toggle-tile-feature,
+    ha-card[data-state="on"] hui-toggle-tile-feature,
+    ha-card.active hui-card-features,
+    ha-card[data-state="on"] hui-card-features {
+      --icon-primary-color: #F4FBF4 !important;
+      --state-icon-color: #F4FBF4 !important;
+      color: #F4FBF4 !important;
+    }
+
+    /* Large Light arch card: target the center icon button when On */
+    :host(hui-light-card) ha-card ha-icon-button.state-on,
+    hui-light-card ha-card ha-icon-button.state-on,
+    :host(hui-light-card) ha-card ha-icon-button.state-on ha-state-icon,
+    hui-light-card ha-card ha-icon-button.state-on ha-state-icon {
+      color: #2E7D32 !important;
+      --state-icon-color: #2E7D32 !important;
+      --icon-primary-color: #2E7D32 !important;
+    }
+
+    /* Keep Section/Group Heading cards luminous pale text over the dark wallpaper */
+    :host(hui-heading-card) ha-card,
+    hui-heading-card ha-card,
+    ha-card.type-heading {
+      padding: 4px 4px !important;
+      --primary-text-color: #F4FBF4 !important;
+      --secondary-text-color: #CBE3CE !important;
+      --icon-primary-color: #F4FBF4 !important;
+      --state-icon-color: #F4FBF4 !important;
+      color: #F4FBF4 !important;
+      background: transparent !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    /* Prevent timezone labels from clipping on compact Clock cards */
+    :host(hui-clock-card) ha-card,
+    hui-clock-card ha-card {
+      padding: 0px 6px !important;
+      display: block !important;
+    }
+
+    :host(hui-clock-card) ha-card .time-wrapper,
+    hui-clock-card ha-card .time-wrapper {
+      height: 100% !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 0px !important;
+      padding: 0px !important;
+    }
+
+    :host(hui-clock-card) ha-card .title,
+    hui-clock-card ha-card .title {
+      font-size: 0.78rem !important;
+      line-height: 1.1 !important;
+      margin: 0px !important;
+      padding: 0px !important;
+    }
+
+    :host(hui-clock-card) ha-card .time,
+    hui-clock-card ha-card .time {
+      font-size: 1.45rem !important;
+      line-height: 1.05 !important;
+      margin: 0px !important;
+      padding: 0px !important;
+    }
+
+  uix-more-info-yaml: |
+    .: |
+      ha-dialog,
+      ha-adaptive-dialog {
+        --ha-dialog-surface-background: #0B1A0E !important;
+        --card-background-color: #0B1A0E !important;
+        --mdc-theme-surface: #0B1A0E !important;
+        --primary-text-color: #F4FBF4 !important;
+        --secondary-text-color: #CBE3CE !important;
+        --ha-dialog-border-radius: 28px 10px 22px 14px !important;
+      }
+    "$": |
+      .mdc-dialog__surface,
+      wa-dialog::part(dialog) {
+        background: #0B1A0E !important;
+        border: 6px solid #020302 !important;
+        border-radius: 28px 10px 22px 14px !important;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.9) !important;
+      }
+
+  modes:
+    dark:
+      # Main dashboard background
+      lovelace-background: 'linear-gradient(rgba(3, 6, 4, 0.45), rgba(3, 6, 4, 0.55)), center / cover no-repeat fixed url("https://githubusercontent.com")'
+      sidebar-background-color: "transparent"
+
+      # Saturated backlit stained-glass greens & chartreuse highlights
+      primary-color: "#1B6E2C"
+      light-primary-color: "#90CD66"
+      dark-primary-color: "#0E4D1E"
+      accent-color: "#2A631E"
+
+      # Deep obsidian shadows & solid dark emerald surfaces for pop-ups and menus
+      primary-background-color: "#040705"
+      secondary-background-color: "#080E0A"
+      card-background-color: "#0B1A0E"
+      ha-card-background: "#0B1A0E"
+      ha-dialog-surface-background: "#0B1A0E"
+      mdc-theme-surface: "#0B1A0E"
+      app-header-background-color: "rgba(4, 7, 5, 0.92)"
+      sidebar-selected-background-color: "rgba(46, 184, 75, 0.24)"
+
+      # Global text colors (used by popups, headers, and headings outside cards)
+      primary-text-color: "#F4FBF4"
+      secondary-text-color: "#CBE3CE"
+      disabled-text-color: "#5E7362"
+      text-primary-color: "#F7FCF7"
+      divider-color: "#020302"
+
+      # Sidebar & icons
+      sidebar-text-color: "#CFE3D1"
