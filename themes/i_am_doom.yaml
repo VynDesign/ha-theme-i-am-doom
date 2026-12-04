@@ -15,7 +15,7 @@ I AM DOOM:
                     rgba(2, 5, 3, 0.72) 72%,
                     rgba(2, 5, 3, 0.86) 100%
                   ),
-                  top / 100% auto no-repeat url("https://githubusercontent.com") !important;
+                  top / 100% auto no-repeat url("https://raw.githubusercontent.com/VynDesign/ha-theme-i-am-doom/main/images/DOOM_sidebar_bg.png") !important;
       --sidebar-background-color: transparent !important;
       border-right: 6px solid #020302 !important;
     }
@@ -46,13 +46,13 @@ I AM DOOM:
         display: block !important;
         background: #020302 !important;
         border: 8px solid #020302 !important;
-        border-radius: 38px 22px 18px 12px !important;
+        border-radius: 34px 12px 18px 15px !important;
         overflow: hidden !important;
         box-shadow: 0 12px 28px rgba(0, 0, 0, 0.78) !important;
         align-self: start !important;
-        --ha-section-grid-column-gap: 4px !important;
-        --ha-section-grid-row-gap: 4px !important;
-        --grid-card-gap: 4px !important;
+        --ha-section-grid-column-gap: 8px !important;
+        --ha-section-grid-row-gap: 8px !important;
+        --grid-card-gap: 8px !important;
       }
 
   uix-badge-yaml: |
@@ -86,7 +86,6 @@ I AM DOOM:
           rgba(144, 205, 102, 0.78) 65%,
           rgba(42, 99, 30, 0.86) 100%
         ) !important;
-        border: 4px solid #020302 !important;
         border-radius: 20px 8px 16px 10px !important;
         box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65) !important;
       }
@@ -174,16 +173,6 @@ I AM DOOM:
     hui-heading-card ha-card,
     ha-card.type-heading {
       padding: 4px 4px !important;
-      --primary-text-color: #F4FBF4 !important;
-      --secondary-text-color: #CBE3CE !important;
-      --icon-primary-color: #F4FBF4 !important;
-      --state-icon-color: #F4FBF4 !important;
-      color: #F4FBF4 !important;
-      background: transparent !important;
-      backdrop-filter: none !important;
-      -webkit-backdrop-filter: none !important;
-      border: none !important;
-      box-shadow: none !important;
     }
 
     /* Prevent timezone labels from clipping on compact Clock cards */
@@ -243,7 +232,7 @@ I AM DOOM:
   modes:
     dark:
       # Main dashboard background
-      lovelace-background: 'linear-gradient(rgba(3, 6, 4, 0.45), rgba(3, 6, 4, 0.55)), center / cover no-repeat fixed url("https://githubusercontent.com")'
+      lovelace-background: 'linear-gradient(rgba(3, 6, 4, 0.45), rgba(3, 6, 4, 0.55)), center / cover no-repeat fixed url("https://raw.githubusercontent.com/VynDesign/ha-theme-i-am-doom/main/images/DOOM_main_bg.jpg")'
       sidebar-background-color: "transparent"
 
       # Saturated backlit stained-glass greens & chartreuse highlights
@@ -271,3 +260,110 @@ I AM DOOM:
 
       # Sidebar & icons
       sidebar-text-color: "#CFE3D1"
+      sidebar-icon-color: "#7FB086"
+      sidebar-selected-icon-color: "#E4F784"
+
+      paper-item-icon-color: "#1B4D22"
+      paper-item-icon-active-color: "#0E3B15"
+      state-icon-color: "#163B1C"
+      state-icon-active-color: "#0A2E10"
+      state-light-active-color: "#1B6E2C"
+      state-inactive-color: "#163B1C"
+      rgb-state-inactive-color: "22, 59, 28"
+      state-unavailable-color: "#163B1C"
+      rgb-state-unavailable-color: "22, 59, 28"
+
+      # Switches & controls
+      switch-checked-color: "#1B6E2C"
+      switch-checked-button-color: "#F2FAF2"
+      switch-checked-track-color: "#163B1C"
+      switch-unchecked-button-color: "#163B1C"
+      switch-unchecked-track-color: "rgba(7, 20, 9, 0.35)"
+      # Badges
+      label-badge-background-color: "#90CD66"
+      label-badge-text-color: "#071409"
+      label-badge-red: "#B83B2E"
+      label-badge-green: "#1B6E2C"
+      label-badge-blue: "#246A82"
+      label-badge-yellow: "#758514"
+      # Fallback border variables
+      ha-card-box-shadow: "0 12px 28px rgba(0, 0, 0, 0.78)"
+
+I AM DOOM (Lite):
+  # Main dashboard background
+  lovelace-background: 'linear-gradient(rgba(3, 6, 4, 0.45), rgba(3, 6, 4, 0.55)), center / cover no-repeat fixed url("https://raw.githubusercontent.com/VynDesign/ha-theme-i-am-doom/main/images/DOOM_main_bg.jpg")'
+  sidebar-background-color: "rgba(4, 10, 6, 0.94)"
+
+  # Saturated backlit stained-glass greens & chartreuse highlights
+  primary-color: "#2E7D32"
+  light-primary-color: "#90CD66"
+  dark-primary-color: "#0A2410"
+  accent-color: "#8CE036"
+
+  # Deep emerald glass surfaces for cards, pop-ups, and Settings menus
+  primary-background-color: "#050D07"
+  secondary-background-color: "#09170C"
+  card-background-color: "rgba(15, 43, 21, 0.88)"
+  ha-card-background: "rgba(15, 43, 21, 0.88)"
+  ha-dialog-surface-background: "#0B1A0E"
+  mdc-theme-surface: "#0B1A0E"
+  app-header-background-color: "rgba(4, 7, 5, 0.94)"
+  sidebar-selected-background-color: "rgba(46, 184, 75, 0.24)"
+
+  # Luminous pale cream text (crisp on dark emerald cards, floating headings, pop-ups, and Settings)
+  primary-text-color: "#F4FBF4"
+  secondary-text-color: "#B8D9BC"
+  disabled-text-color: "#5E7D63"
+  text-primary-color: "#F7FCF7"
+  ha-card-header-color: "#F4FBF4"
+  divider-color: "#020302"
+
+  # Sidebar & navigation
+  sidebar-text-color: "#CFE3D1"
+  sidebar-icon-color: "#7FB086"
+  sidebar-selected-icon-color: "#E4F784"
+
+  # Inactive & default icons (muted sage-emerald)
+  paper-item-icon-color: "#7FB086"
+  paper-item-icon-active-color: "#AEE637"
+  state-icon-color: "#7FB086"
+  state-icon-active-color: "#AEE637"
+  state-inactive-color: "#6B9972"
+  rgb-state-inactive-color: "107, 153, 114"
+  state-unavailable-color: "#4A694F"
+  rgb-state-unavailable-color: "74, 105, 79"
+
+  # Active Tile & entity colors (luminous chartreuse-emerald instead of amber/yellow)
+  state-active-color: "#AEE637"
+  rgb-state-active-color: "174, 230, 55"
+  state-light-active-color: "#AEE637"
+  rgb-state-light-active-color: "174, 230, 55"
+  state-switch-active-color: "#AEE637"
+  rgb-state-switch-active-color: "174, 230, 55"
+  state-switch-on-color: "#AEE637"
+  state-light-on-color: "#AEE637"
+  state-automation-active-color: "#AEE637"
+  rgb-state-automation-active-color: "174, 230, 55"
+  state-binary-sensor-active-color: "#AEE637"
+  rgb-state-binary-sensor-active-color: "174, 230, 55"
+
+  # Switches & controls
+  switch-checked-color: "#8CE036"
+  switch-checked-button-color: "#F4FBF4"
+  switch-checked-track-color: "#2E7D32"
+  switch-unchecked-button-color: "#7FB086"
+  switch-unchecked-track-color: "rgba(2, 5, 3, 0.65)"
+
+  # Badges
+  label-badge-background-color: "rgba(15, 43, 21, 0.92)"
+  label-badge-text-color: "#F4FBF4"
+  label-badge-red: "#D9534F"
+  label-badge-green: "#8CE036"
+  label-badge-blue: "#4FA3C2"
+  label-badge-yellow: "#C4D92E"
+
+  # Stained-glass lead borders & asymmetric corners
+  ha-card-border-radius: "35px 8px 22px 14px"
+  ha-card-border-width: "4px"
+  ha-card-border-color: "#020302"
+  ha-card-box-shadow: "0 10px 24px rgba(0, 0, 0, 0.78)"
