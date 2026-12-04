@@ -2,6 +2,8 @@
 
 A backlit emerald-and-chartreuse stained-glass theme for Home Assistant inspired by *Avengers: Doomsday*, featuring dark leadwork section frames, glowing radial glass cards, and high-contrast cathedral controls.
 
+![I AM DOOM Dashboard Preview](support/I_AM_DOOM_screenshot.png)
+
 ## Prerequisites
 * **[UIX (UI eXtension)](https://github.com)** installed via HACS (required for section lead frames, radial card gradients, sidebar overlay, and pop-up styling).
 * Ensure `frontend:` in your `configuration.yaml` includes:
