@@ -367,3 +367,63 @@ I AM DOOM (Lite):
   ha-card-border-width: "4px"
   ha-card-border-color: "#020302"
   ha-card-box-shadow: "0 10px 24px rgba(0, 0, 0, 0.78)"
+  # Form inputs, dropdowns, and Material Design text fields
+  input-fill-color: "#071409"
+  input-ink-color: "#F4FBF4"
+  input-label-ink-color: "#B8D9BC"
+  input-disabled-fill-color: "rgba(7, 20, 9, 0.55)"
+  input-disabled-ink-color: "#5E7D63"
+  input-disabled-label-ink-color: "#5E7D63"
+  input-idle-line-color: "#2E7D32"
+  input-hover-line-color: "#8CE036"
+  input-dropdown-icon-color: "#B8D9BC"
+  # 2026.4+ Semantic Form & Input variables (fixes white-on-white inputs in automation & settings editors)
+  ha-color-form-background: "#071409"
+  ha-color-form-background-hover: "#0F2614"
+  ha-color-form-background-disabled: "rgba(7, 20, 9, 0.55)"
+  ha-color-border-quiet: "#1B4D22"
+  ha-color-border-normal: "#2E7D32"
+  ha-color-border-loud: "#8CE036"
+  ha-color-text-primary: "#F4FBF4"
+  ha-color-text-secondary: "#B8D9BC"
+  ha-color-text-disabled: "#5E7D63"
+  wa-color-neutral-fill-normal: "#071409"
+  wa-color-neutral-fill-quiet: "#0F2614"
+  wa-color-neutral-fill-loud: "#2E7D32"
+    
+  # Semantic quiet/normal/loud fills for selected dropdown items & automation trigger pills
+  ha-color-fill-primary-quiet-resting: "#163B1C"
+  ha-color-fill-primary-quiet-hover: "#1F4F27"
+  ha-color-fill-primary-quiet-active: "#2E7D32"
+  ha-color-fill-primary-normal-resting: "#1B4D22"
+  ha-color-fill-primary-normal-hover: "#2E7D32"
+  ha-color-fill-primary-normal-active: "#2E7D32"
+  ha-color-fill-primary-loud-resting: "#2E7D32"
+  ha-color-fill-primary-loud-hover: "#388E3C"
+  ha-color-fill-primary-loud-active: "#1B6E2C"
+
+  # Make trigger & entity callout pills match with a deep obsidian fill and emerald border
+  ha-color-fill-neutral-quiet-resting: "#071409"
+  ha-color-fill-neutral-quiet-hover: "#0B1E0E"
+  ha-color-fill-neutral-quiet-active: "#122E17"
+  ha-color-fill-neutral-normal-resting: "#071409"
+  ha-color-fill-neutral-normal-hover: "#0B1E0E"
+  ha-color-fill-neutral-normal-active: "#122E17"
+
+  # Matching semantic text tokens inside those pills
+  ha-color-on-primary-quiet: "#F4FBF4"
+  ha-color-on-primary-normal: "#F4FBF4"
+  ha-color-on-primary-loud: "#F4FBF4"
+  ha-color-on-neutral-quiet: "#F4FBF4"
+  ha-color-on-neutral-normal: "#F4FBF4"
+  ha-color-on-neutral-loud: "#F4FBF4"
+
+  # Semantic neutral & primary borders (adds the #2E7D32 border to trigger pills & inputs)
+  ha-color-border-neutral-quiet: "#2E7D32"
+  ha-color-border-neutral-normal: "#2E7D32"
+  ha-color-border-neutral-loud: "#8CE036"
+  ha-color-border-primary-quiet: "#2E7D32"
+  ha-color-border-primary-normal: "#2E7D32"
+  ha-color-border-primary-loud: "#8CE036"
+
+  code-editor-background-color: "#071409"
